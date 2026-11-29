@@ -1,0 +1,76 @@
+{
+  "quests": [
+    {
+      "id": "lost_cat_river",
+      "title": "The Lost Cat by the River",
+      "short_label": "Lost Cat",
+      "rescue_position": [-25.2, 0.0, 18.8],
+      "rescue_yaw_degrees": 180.0,
+      "cat_dialogue": "Meow~ ♪ (Mii-chan purrs happily and trots home to Shizuka's front garden!)",
+      "shizuka_reward_line": "Oh, you found Mii-chan by the river bridge! Thank you so much, Nobita!"
+    },
+    {
+      "id": "dorayaki_run",
+      "title": "Dorayaki Run for Doraemon",
+      "short_label": "Dorayaki",
+      "pickup_dialogue": "Picked up a warm box of fresh dorayaki from the Bakery! Bring it to Doraemon!",
+      "doraemon_reward_line": "Yummy!! Fresh dorayaki from the Bakery! You're the best friend ever, Nobita!"
+    },
+    {
+      "id": "shizuka_sheet_music",
+      "title": "Shizuka's Lost Sheet Music",
+      "short_label": "Sheet Music",
+      "pickup_dialogue": "Found Shizuka's violin sheet music in Cherry Blossom Park! Bring it back to Shizuka!",
+      "shizuka_music_reward_line": "My violin sheet music! You found it in Cherry Blossom Park—now I can practice my recital, thank you Nobita!"
+    },
+    {
+      "id": "ninja_scroll_hill",
+      "title": "Hattori's Hilltop Ninja Scroll",
+      "short_label": "Ninja Scroll",
+      "pickup_dialogue": "Found Hattori's golden ninja scroll on Ura-yama Hilltop! Fly up to Kenichi's roof to return it to Hattori!",
+      "hattori_reward_line": "Nin-nin! You retrieved my secret ninja scroll from Ura-yama Hilltop and flew up to the roof! True shinobi skill, de gozaru!"
+    },
+    {
+      "id": "shishimaru_chikuwa",
+      "title": "Chikuwa Treat for Shishimaru",
+      "short_label": "Chikuwa",
+      "pickup_dialogue": "Picked up hot toasted chikuwa fish-cakes from the Ramen Shop! Bring them to Shishimaru outside Kenichi's house!",
+      "shishimaru_reward_line": "Woof-woof!! Chikuwa!! ♪ (Shishimaru does a happy ninja backflip and gobbles up the toasted chikuwa!)"
+    },
+    {
+      "id": "gian_concert",
+      "title": "Gian's Open Lot Recital",
+      "short_label": "Concert",
+      "pickup_dialogue": "Picked up a front-row VIP ticket from Gian's Open Lot microphone stage! Talk to Gian if you're brave enough for his recital!",
+      "gian_reward_line": "BOEeee~ ♪ You brought the VIP ticket to my Open Lot solo recital, Nobita?! My heart is full—I'll sing my three-hour encore just for you!!"
+    },
+    {
+      "id": "perman_patrol_badge",
+      "title": "Perman Rooftop Patrol Badge",
+      "short_label": "Patrol",
+      "pickup_dialogue": "Retrieved the golden Perman Star Badge from the Elementary School rooftop! Fly back down and deliver it to Pako (Perman 2) outside Mitsuo's house!",
+      "pako_reward_line": "You flew all the way up to the Elementary School roof and brought back the Perman Star Badge! You're an honorary Perman team member, Nobita!"
+    },
+    {
+      "id": "homework_help",
+      "title": "After-School Homework Help",
+      "pickup_flag": "has_homework_notebook",
+      "complete_flag": "homework_delivered",
+      "kenichi_reward_line": "You found our math homework workbook outside the Bookstore, Nobita! Now we can finish before sunset and play with Hattori!"
+    },
+    {
+      "id": "suneo_bragging",
+      "title": "Suneo's Bragging Challenge",
+      "pickup_flag": "has_rc_plane",
+      "complete_flag": "rc_plane_delivered",
+      "suneo_reward_line": "W-what?! A custom Doraemon Super Jet model?! Okay, okay, Nobita—I admit that's even cooler than my imported RC plane!"
+    },
+    {
+      "id": "cherry_blossom_festival",
+      "title": "Cherry Blossom Festival Picnic",
+      "pickup_flag": "has_hanami_basket",
+      "complete_flag": "hanami_basket_delivered",
+      "kemumaki_reward_line": "T-tri-colored hanami dango from the Shopping Street?! Even a Koga ninja can't resist a Cherry Blossom Festival picnic with Kagechiyo—thank you, Nobita!"
+    }
+  ]
+}

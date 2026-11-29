@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/outline_post.gdshader" id="1_outline_shader"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_outline_post"]
+shader = ExtResource("1_outline_shader")
+
+[sub_resource type="QuadMesh" id="QuadMesh_outline_post"]
+material = SubResource("ShaderMaterial_outline_post")
+size = Vector2(2, 2)
+flip_faces = true
+
+[node name="OutlinePost" type="MeshInstance3D"]
+cast_shadow = 0
+extra_cull_margin = 16384.0
+mesh = SubResource("QuadMesh_outline_post")

@@ -1,0 +1,86 @@
+{
+  "Doraemon": {
+    "speaker": "Doraemon",
+    "lines": [
+      "Welcome home, Nobita! Press E on the pink Anywhere Door by the street to travel around town, or press F to fly with your Bamboo Copter!",
+      "If you get hungry, the Bakery on the shopping street has fresh dorayaki!"
+    ]
+  },
+  "Shizuka": {
+    "speaker": "Shizuka",
+    "lines": [
+      "Hello, Nobita! The cherry blossoms in the park look lovely today, don't they?",
+      "Let's walk over to Ura-yama hill later and watch the golden sunset!"
+    ]
+  },
+  "Gian": {
+    "speaker": "Gian",
+    "lines": [
+      "Hey Nobita! I'm practicing for my big recital right here at the Open Lot pipes!",
+      "Wait till you hear my new song—nobody skips a Gian concert!"
+    ]
+  },
+  "Suneo": {
+    "speaker": "Suneo",
+    "lines": [
+      "Hmph! Look at the neighbourhood from here, Nobita—my house still has the nicest garden on the block!",
+      "Did you try the Anywhere Door yet? Even I have to admit Doraemon's gadgets are pretty cool."
+    ]
+  },
+  "Kenichi": {
+    "speaker": "Kenichi",
+    "lines": [
+      "Hi Nobita! Hattori is up on our house roof keeping ninja watch—fly up with your Bamboo Copter to say hello!",
+      "Just don't tell Shishimaru if you have any chikuwa snacks!"
+    ]
+  },
+  "Hattori": {
+    "speaker": "Hattori",
+    "lines": [
+      "Nin-nin! From the top of Kenichi's roof, I can watch over the whole neighbourhood, de gozaru!",
+      "Your Bamboo Copter flight technique is improving, Nobita-dono!"
+    ]
+  },
+  "Perman": {
+    "speaker": "Perman 1 (Mitsuo)",
+    "lines": [
+      "Perman 1 on patrol! Whenever someone in town needs help, I'm ready to zoom into the sky!",
+      "Keep my secret identity safe from everyone at school, okay?"
+    ]
+  },
+  "Pako": {
+    "speaker": "Pako (Perman 2)",
+    "lines": [
+      "Perman 1 and I just finished our sky patrol! I left our spare Perman Star Badge up on the Elementary School West Wing roof—can you fly up with your Bamboo Copter and grab it?",
+      "Being Perman 2 is top secret! Don't tell anyone my real identity!"
+    ]
+  },
+  "Kemumaki": {
+    "speaker": "Kemumaki",
+    "lines": [
+      "Hmph! Hattori thinks his Iga ninja arts are unbeatable, but my Koga ninja techniques are second to none!",
+      "Have you seen a black cat on the Open Lot pipes? Even Kagechiyo would be jealous of that perch!"
+    ]
+  },
+  "Shinzo": {
+    "speaker": "Shinzo",
+    "lines": [
+      "Big brother Hattori is up on the roof, and Shishimaru and I are guarding Kenichi's front gate, de gozaru!",
+      "Wait till you hear my ultra-loud ninja crying technique—WAAAH~!!"
+    ]
+  },
+  "Booby": {
+    "speaker": "Booby (Perman 3)",
+    "lines": [
+      "Ukee-kee!! (Perman 3 reporting for duty! With Perman 1 and Pako here, the whole Perman team is ready to protect the neighbourhood!)",
+      "Ukee~♪ (If you spot any delicious bananas near the Shopping Street, let me know!)"
+    ]
+  },
+  "CopyRobot": {
+    "speaker": "Copy Robot (Nobita #2)",
+    "lines": [
+      "BEEP-BOOP! I'm your Copy Robot! Press [G] with the Copy Robot gadget equipped whenever you want to recall me to your pocket!",
+      "I'll stand guard right here while you explore the neighbourhood or fly with your Bamboo Copter!"
+    ]
+  }
+}

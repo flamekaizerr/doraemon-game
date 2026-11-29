@@ -1,0 +1,23 @@
+# Godot-generated editor/import state
+.godot/
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Screenshot captures are review evidence, not Godot runtime assets.
+screenshots/*.png.import
+
+# Local analysis output; visual review belongs in screenshots/ instead.
+graphify-out/
+
+.env
+.env.*
+*.pem
+*.key
+secrets/
+*.md
+!README.md
+screenshots/
+tests/
+tools/

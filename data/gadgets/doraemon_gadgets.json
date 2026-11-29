@@ -1,0 +1,43 @@
+{
+  "gadgets": [
+    {
+      "id": "bamboo_copter",
+      "title": "Bamboo Copter",
+      "hint": "[F] Fly in the Sky"
+    },
+    {
+      "id": "anywhere_door",
+      "title": "Anywhere Door",
+      "hint": "[E] Pink Doors / [G] Portable Door Menu"
+    },
+    {
+      "id": "small_light",
+      "title": "Small Light",
+      "hint": "[G] Shrink / Restore Nearby Object",
+      "shrink_scale": 0.45
+    },
+    {
+      "id": "time_cloth",
+      "title": "Time Cloth",
+      "hint": "[T] Cycle Time of Day (Golden Hour / Sunset / Evening)"
+    },
+    {
+      "id": "copy_robot",
+      "title": "Copy Robot",
+      "hint": "[G] Place / Recall Nobita Copy Robot"
+    },
+    {
+      "id": "perman_mask",
+      "title": "Perman Mask & Cape",
+      "hint": "[G] Toggle Perman Disguise & Super Speed"
+    },
+    {
+      "id": "ninja_shuriken",
+      "title": "Practice Shuriken",
+      "hint": "[G] Throw Decorative Shuriken at Target",
+      "name": "Practice Shuriken",
+      "type": "ninja",
+      "action_hint": "[G] Throw Decorative Shuriken at Target"
+    }
+  ]
+}

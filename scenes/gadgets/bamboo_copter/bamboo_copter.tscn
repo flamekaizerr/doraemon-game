@@ -1,0 +1,54 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scenes/gadgets/bamboo_copter/bamboo_copter.gd" id="1_copter"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_head_cup"]
+top_radius = 0.042
+bottom_radius = 0.06
+height = 0.036
+radial_segments = 16
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_stem"]
+top_radius = 0.022
+bottom_radius = 0.022
+height = 0.12
+radial_segments = 12
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_hub"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.07
+radial_segments = 16
+
+[sub_resource type="BoxMesh" id="BoxMesh_blade_x"]
+size = Vector3(0.46, 0.016, 0.06)
+
+[sub_resource type="BoxMesh" id="BoxMesh_blade_z"]
+size = Vector3(0.06, 0.016, 0.46)
+
+[node name="BambooCopter" type="Node3D"]
+visible = false
+position = Vector3(0, 1.86, 0)
+script = ExtResource("1_copter")
+
+[node name="HeadCup" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.018, 0)
+mesh = SubResource("CylinderMesh_head_cup")
+
+[node name="Stem" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.08, 0)
+mesh = SubResource("CylinderMesh_stem")
+
+[node name="Rotor" type="Node3D" parent="."]
+position = Vector3(0, 0.165, 0)
+
+[node name="Hub" type="MeshInstance3D" parent="Rotor"]
+mesh = SubResource("CylinderMesh_hub")
+
+[node name="BladeX" type="MeshInstance3D" parent="Rotor"]
+position = Vector3(0, -0.012, 0)
+mesh = SubResource("BoxMesh_blade_x")
+
+[node name="BladeZ" type="MeshInstance3D" parent="Rotor"]
+position = Vector3(0, 0.012, 0)
+mesh = SubResource("BoxMesh_blade_z")
